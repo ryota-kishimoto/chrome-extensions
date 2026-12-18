@@ -3,7 +3,7 @@
 	applies: (url) => /\/pull\/\d+\/(files|changes)/.test(url.pathname),
 	async run({ $$, waitFor }) {
 		const HEADER =
-			'[class*="DiffFileHeader-module__diff-file-header"], div.file.js-file .file-header[data-path]';
+			'[class*="diff-file-header__"], div.file.js-file .file-header[data-path]';
 		await waitFor(() => $$(HEADER).length > 0);
 		const headers = $$(HEADER);
 		// Lottie detection needs the file contents, so only HTML files give a
@@ -11,7 +11,7 @@
 		const html = headers.filter((header) =>
 			/\.html?$/i.test(
 				header.getAttribute("data-path") ??
-					header.querySelector('[class*="DiffFileHeader-module__file-name"]')
+					header.querySelector('[class*="file-name__"]')
 						?.textContent ??
 					"",
 			),

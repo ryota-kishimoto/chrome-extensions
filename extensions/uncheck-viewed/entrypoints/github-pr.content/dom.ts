@@ -4,7 +4,7 @@ const SELECTORS = {
 	// new experience
 	viewedButton: 'button[aria-label="Viewed"][aria-pressed="true"]',
 	filesCountText: '[class*="FilesCountText"]',
-	viewedProgress: '[class*="ViewedFileProgress-module__ProgressContainer"]',
+	viewedProgress: '[class*="ProgressContainer__"]',
 	// classic view
 	viewedCheckbox: "input.js-reviewed-checkbox:checked",
 	filesViewedText: ".diffbar-item.hide-md.hide-sm",
