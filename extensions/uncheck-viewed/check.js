@@ -6,7 +6,7 @@
 			markup: {
 				insertTarget:
 					$$(
-						'[class*="ViewedFileProgress-module__ProgressContainer"], .pr-review-tools > div:has(#copilot-diff-header-button), .diffbar-item.hide-md.hide-sm',
+						'[class*="ProgressContainer__"], .pr-review-tools > div:has(#copilot-diff-header-button), .diffbar-item.hide-md.hide-sm',
 					).length > 0,
 				viewedCount:
 					$$('[class*="FilesCountText"], .diffbar-item.hide-md.hide-sm')

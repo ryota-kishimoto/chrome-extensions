@@ -4,10 +4,10 @@ const PREVIEW_BUTTON_CLASS = "diff-preview-btn";
 // the classic server-rendered one it still falls back to. Both are matched so a
 // switch either way doesn't take the button away.
 const SELECTORS = {
-	fileHeader: '[class*="DiffFileHeader-module__diff-file-header"]',
-	fileName: '[class*="DiffFileHeader-module__file-name"]',
-	diffEntry: '[class*="PullRequestDiffsList-module__diffEntry"]',
-	diffContainer: '[class*="Diff-module__diff__"]',
+	fileHeader: '[class*="diff-file-header__"]',
+	fileName: '[class*="file-name__"]',
+	diffEntry: '[class*="diffEntry__"]',
+	diffContainer: '[class*="diff__"]',
 	headerActions: ".flex-justify-end",
 	moreOptionsButton: "button",
 	viewFileLink: 'a[href*="/blob/"]',
